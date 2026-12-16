@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="LandLine HyperCore: herramienta auxiliar de código abierto para diagnóstico y optimización de experiencias PCVR.">
+  <title>LandLine HyperCore — El núcleo de tu PCVR</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="LandLine, inicio">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>LandLine</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#caracteristicas">Características</a>
+      <a href="#funcionamiento">Funcionamiento</a>
+      <a href="#seguridad">Seguridad</a>
+      <a href="#estado">Desarrollo</a>
+    </nav>
+    <a class="header-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> PROYECTO OPEN SOURCE · EN DESARROLLO</div>
+        <h1>Tu PCVR.<br><span>Más estable.</span><br>Más inteligente.</h1>
+        <p class="hero-lead">Presentamos <strong>LandLine HyperCore</strong>: una herramienta auxiliar creada para diagnosticar y mejorar la experiencia PCVR, con especial atención a la conexión entre el PC y el visor.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#funcionamiento">Descubrir el proyecto <span>→</span></a>
+          <a class="button button-quiet" href="#estado">Ver el desarrollo</a>
+        </div>
+        <div class="hero-note"><span class="tiny-shield">◇</span> Independiente. Reversible. Diseñado para convivir con tus herramientas.</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración abstracta del núcleo HyperCore">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="core-glow"></div>
+        <div class="core">
+          <div class="core-inner">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Símbolo geométrico de HyperCore">
+              <path d="M60 8 105 34v52l-45 26L15 86V34Z" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="m60 26 29 17v34L60 94 31 77V43Z" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".6"/>
+              <path d="M60 26v68M31 43l58 34M89 43 31 77" stroke="currentColor" stroke-width="1.5" opacity=".55"/>
+              <circle cx="60" cy="60" r="9" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+        <div class="floating-tag tag-top"><span class="tag-pulse"></span> HyperCore Engine</div>
+        <div class="floating-tag tag-bottom">PC ↔ VISOR <span>●</span></div>
+        <div class="art-caption">CONECTIVIDAD <b>·</b> ESTABILIDAD <b>·</b> CONTROL</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Áreas de trabajo">
+      <div>DIAGNÓSTICO <i>✳</i> RED Y CONECTIVIDAD <i>✳</i> CALIDAD ADAPTATIVA <i>✳</i> LATENCIA <i>✳</i> RECUPERACIÓN <i>✳</i></div>
+    </section>
+
+    <section class="section-wrap section" id="caracteristicas">
+      <div class="section-heading">
+        <div class="eyebrow">01 / CAPACIDADES</div>
+        <h2>Todo conectado.<br><span>Nada a ciegas.</span></h2>
+        <p>HyperCore se plantea como una capa auxiliar de supervisión y optimización. Estas son las áreas que guían su desarrollo.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large">
+          <div class="feature-icon">⌁</div><div class="card-index">01</div>
+          <h3>Red bajo control</h3>
+          <p>Supervisión de la conexión entre el PC y el visor: estabilidad, latencia, variaciones y pérdida de paquetes cuando los datos estén disponibles.</p>
+          <span class="card-foot">NETWORK MONITOR</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">◈</div><div class="card-index">02</div>
+          <h3>Calidad adaptativa</h3>
+          <p>Preparado para ajustar la calidad progresivamente según las capacidades reales de la conexión y las interfaces compatibles.</p>
+          <span class="card-foot">ADAPTIVE QUALITY</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">⌗</div><div class="card-index">03</div>
+          <h3>Diagnóstico claro</h3>
+          <p>Recopilación de información útil para identificar posibles problemas de red, procesos y entorno PCVR.</p>
+          <span class="card-foot">DIAGNOSTICS</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">⟳</div><div class="card-index">04</div>
+          <h3>Recuperación segura</h3>
+          <p>Diseño orientado a detectar fallos y actuar de forma limitada, evitando reinicios indiscriminados o cambios innecesarios.</p>
+          <span class="card-foot">RECOVERY ENGINE</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="funcionamiento">
+      <div class="section-wrap split">
+        <div>
+          <div class="eyebrow">02 / ARQUITECTURA</div>
+          <h2>Una capa auxiliar.<br><span>No otro driver.</span></h2>
+          <p class="section-copy">LandLine HyperCore está concebido como un servicio independiente. No pretende sustituir a RinCast ni hacerse pasar por un dispositivo de SteamVR: su objetivo es supervisar el entorno y utilizar únicamente mecanismos compatibles.</p>
+          <a class="text-link" href="#seguridad">Conoce el enfoque de seguridad <span>→</span></a>
+        </div>
+        <div class="architecture">
+          <div class="arch-node arch-main"><span class="arch-symbol">◇</span><div><b>LandLine HyperCore</b><small>Servicio auxiliar</small></div><span class="arch-state">CORE</span></div>
+          <div class="arch-lines"><span></span><span></span><span></span></div>
+          <div class="arch-children">
+            <div class="arch-node"><span class="mini-icon">⌁</span><div><b>Red</b><small>Conexión y métricas</small></div></div>
+            <div class="arch-node"><span class="mini-icon">◈</span><div><b>PCVR</b><small>Procesos y rendimiento</small></div></div>
+            <div class="arch-node"><span class="mini-icon">⟳</span><div><b>Diagnóstico</b><small>Registro y recuperación</small></div></div>
+          </div>
+          <div class="arch-caption">ESQUEMA CONCEPTUAL · SUJETO A CAMBIOS</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="seguridad">
+      <div class="section-heading">
+        <div class="eyebrow">03 / PRINCIPIOS</div>
+        <h2>La estabilidad es<br><span>la prioridad.</span></h2>
+      </div>
+      <div class="principles">
+        <div><span>01</span><section><h3>No modificar el original</h3><p>La integración no debe depender de alterar archivos internos de RinCast.</p></section></div>
+        <div><span>02</span><section><h3>Reversible por diseño</h3><p>Los cambios futuros deberán guardar sus valores previos y permitir restaurarlos.</p></section></div>
+        <div><span>03</span><section><h3>Seguridad de red</h3><p>No desactivar el firewall ni abrir puertos indiscriminadamente. Cualquier regla deberá estar justificada y limitada.</p></section></div>
+        <div><span>04</span><section><h3>Independencia</h3><p>RinCast debe poder seguir funcionando aunque HyperCore se cierre o se desinstale.</p></section></div>
+      </div>
+    </section>
+
+    <section class="section section-status" id="estado">
+      <div class="section-wrap status-panel">
+        <div>
+          <div class="eyebrow">04 / ESTADO DEL PROYECTO</div>
+          <h2>Construyendo<br><span>desde la base.</span></h2>
+          <p>El desarrollo comienza por una fase de diagnóstico de solo lectura. Las funciones de optimización se incorporarán después de validar compatibilidad, seguridad y estabilidad.</p>
+        </div>
+        <div class="roadmap">
+          <div class="roadmap-item current"><span class="roadmap-mark"></span><div><small>FASE 01 · ACTUAL</small><b>Diagnóstico</b><p>Recopilación de información sin modificar el sistema.</p></div><em>EN PROGRESO</em></div>
+          <div class="roadmap-item"><span class="roadmap-mark"></span><div><small>FASE 02</small><b>Supervisión</b><p>Métricas de red y entorno PCVR.</p></div><em>PLANIFICADA</em></div>
+          <div class="roadmap-item"><span class="roadmap-mark"></span><div><small>FASE 03</small><b>Optimización adaptativa</b><p>Ajustes compatibles, medidos y reversibles.</p></div><em>PLANIFICADA</em></div>
+          <div class="roadmap-item"><span class="roadmap-mark"></span><div><small>FASE 04</small><b>Recuperación asistida</b><p>Detección y recuperación controlada de incidencias.</p></div><em>PLANIFICADA</em></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap final-cta">
+      <div class="eyebrow">LANDLINE · PCVR TOOLS</div>
+      <h2>El siguiente paso<br>empieza aquí.</h2>
+      <p>Explora el proyecto, consulta su evolución y sigue el desarrollo de HyperCore.</p>
+      <a class="button button-primary" href="https://github.com/" target="_blank" rel="noreferrer">Visitar GitHub <span>↗</span></a>
+      <small>LandLine HyperCore es un proyecto independiente y no oficial. No está afiliado ni respaldado por los desarrolladores de RinCast, SteamVR o Meta.</small>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#inicio"><span class="brand-mark"><span></span><span></span><span></span></span><span>LandLine</span></a>
+    <span>© <span id="year"></span> LandLine. Proyecto independiente.</span>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

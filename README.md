@@ -1,26 +1,25 @@
-# LandLine
+# LandLine HyperWeb
 
-Herramienta auxiliar para PCVR con [RinCast](https://github.com/TheReal-Flo/RinCast). Proyecto independiente, no oficial.
+Página web oficial de presentación de **LandLine HyperCore**. Sitio estático preparado para GitHub Pages.
 
-## Estado
+## Publicación con GitHub Pages
 
-Fase 1: diagnóstico. **Solo lee**: no cambia ajustes, firewall ni procesos.
+1. Sube el contenido de esta carpeta al repositorio `LandLine-HyperWeb`.
+2. En GitHub, abre **Settings → Pages**.
+3. En **Build and deployment**, selecciona **Deploy from a branch**.
+4. Selecciona la rama `main` y la carpeta `/ (root)`.
+5. Guarda los cambios. GitHub Pages publicará la web en unos minutos.
 
-## Uso
+## Personalización pendiente
 
-1. Abre RinCast, conecta el visor y, si quieres, entra en SteamVR.
-2. En la carpeta del script, abre PowerShell y ejecuta:
+- Sustituir los enlaces `https://github.com/` por la URL real del repositorio.
+- Añadir el logotipo definitivo si se crea uno.
+- Incorporar la traducción al inglés en una futura versión.
 
-       powershell -ExecutionPolicy Bypass -File .\LandLine-Diagnostico.ps1
+## Tecnologías
 
-3. Se crea un archivo `LandLine-informe-<fecha>.txt` en la misma carpeta.
+HTML, CSS y JavaScript sin dependencias de compilación. Las fuentes tipográficas se cargan desde Google Fonts; el resto de la página funciona como sitio estático.
 
-El informe oculta IP, nombre de usuario y nombre del visor, y no copia datos de la cuenta.
-Revísalo antes de compartirlo.
+## Nota
 
-## Qué mira
-
-Equipo y GPU, procesos de RinCast y SteamVR, red, puertos UDP 38710/38711, firewall,
-ajustes de vídeo de RinCast, su registro y la latencia hasta el visor.
-
-El ping mide solo la red, no la latencia total desde que te mueves hasta que lo ves.
+LandLine HyperCore es un proyecto independiente y no oficial. No está afiliado ni respaldado por RinCast, SteamVR o Meta.
